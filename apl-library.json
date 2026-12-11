@@ -1,0 +1,20 @@
+{
+  "name": "coqui_tts_trainer",
+  "package": "coqui-tts-trainer",
+  "version": "1.0.0",
+  "title": "مكتبة coqui_tts_trainer للغة APL",
+  "description": "مكتبة trainer للغة APL. كلمات عربية للغة APL تلف حزمة trainer.",
+  "entry": "coqui_tts_trainer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "coqui-tts-trainer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "coqui_tts_trainer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-coqui_tts_trainer"
+}
