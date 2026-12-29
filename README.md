@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة coqui_tts_trainer للغة APL
 
 مكتبة trainer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `trainer`.
